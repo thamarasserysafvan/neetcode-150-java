@@ -1,7 +1,6 @@
 class Solution {
     public int characterReplacement(String s, int k) {
         int freq[] = new int[26];
-        // String temp=s.upperCase();
         int left=0;
         int maxLen=0;
         int maxFreq=0;
