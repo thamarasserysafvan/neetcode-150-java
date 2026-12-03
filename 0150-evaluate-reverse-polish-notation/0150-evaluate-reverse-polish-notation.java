@@ -1,6 +1,6 @@
 class Solution {
     public int evalRPN(String[] tokens) {
-        ArrayList<Integer> numbers = new ArrayList<>();
+        Deque<Integer> numbers = new ArrayDeque<>();
         int res=0;
         int num2,num1;
         for(int i=0;i<tokens.length;i++){
