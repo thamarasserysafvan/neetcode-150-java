@@ -6,39 +6,37 @@ class Solution {
         for(int i=0;i<tokens.length;i++){
              switch(tokens[i]){
                 case "+":
-                num2=numbers.removeLast();
-                num1=numbers.removeLast();
+                num2=numbers.pop();
+                num1=numbers.pop();
                 res=num1+num2;
-                numbers.add(res);
+                numbers.push(res);
                 break;
                 
                 case "-":
-                num2=numbers.removeLast();
-                num1=numbers.removeLast();
+                num2=numbers.pop();
+                num1=numbers.pop();
                 res=num1-num2;
-                numbers.add(res);
+                numbers.push(res);
                 break;
                 case "*":
-                num2=numbers.removeLast();
-                num1=numbers.removeLast();
+                num2=numbers.pop();
+                num1=numbers.pop();
                 res=num1*num2;
-                numbers.add(res);
+                numbers.push(res);
                 break;
 
                 case "/":
-                num2=numbers.removeLast();
-                num1=numbers.removeLast();
+                num2=numbers.pop();
+                num1=numbers.pop();
                 res=num1/num2;
-                numbers.add(res);
+                numbers.push(res);
                 break;
-                default:numbers.add(Integer.parseInt(tokens[i]));
+                default:numbers.push(Integer.parseInt(tokens[i]));
              }  
 
         }
-        for(int i : numbers){
-            System.out.println(i);
-        }
-        return numbers.removeLast();
+      
+        return numbers.pop();
         
     }
 }
